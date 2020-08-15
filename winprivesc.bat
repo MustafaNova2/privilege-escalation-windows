@@ -13,7 +13,7 @@ echo "| |/ |/ / / / / / ____/ /  / /| |/ / /___(__  ) /__
 echo "|__/|__/_/_/ /_/_/   /_/  /_/ |___/_____/____/\___/
 echo.
 echo Windows Enumeration and Privilege Escalation Script
-echo www.joshruppe.com ^| Twitter: @josh_ruppe
+echo MustafaNova2
 echo.
 
 echo 1 - All to Report
@@ -37,7 +37,7 @@ IF %C%==7 GOTO EXIT
 :ALL
 echo WinPrivEsc >> report.txt
 echo Windows Enumeration and Privilege Escalation Script>> report.txt
-echo www.joshruppe.com ^| Twitter: @josh_ruppe>> report.txt
+echo www.mustafa2.com ^| Twitter: @mustafa2>> report.txt
 echo.>> report.txt
 echo Report generated: >> report.txt
 echo. >> report.txt

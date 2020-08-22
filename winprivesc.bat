@@ -12,7 +12,7 @@ echo "| | /| / / / __ \/ /_/ / ___/ / | / / __/ / ___/ ___/
 echo "| |/ |/ / / / / / ____/ /  / /| |/ / /___(__  ) /__
 echo "|__/|__/_/_/ /_/_/   /_/  /_/ |___/_____/____/\___/
 echo.
-echo Windows Enumeration and Privilege Escalation Script
+echo Windows Enumeration and Privilege Escalation Script !
 echo MustafaNova2
 echo.
 
